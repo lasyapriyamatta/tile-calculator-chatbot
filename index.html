@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Tile Calculator Chatbot</title>
+
+  <!-- Link CSS -->
+  <link rel="stylesheet" href="style.css" />
+
+  <!-- jsPDF CDN -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js"></script>
+</head>
+<body>
+
+  <!-- Language Dropdown -->
+  <div style="text-align:center; padding: 10px;">
+    🌐 Language:
+    <select id="langSelect" onchange="setLanguage(this.value)">
+      <option value="en">English</option>
+      <option value="te">Telugu</option>
+    </select>
+  </div>
+
+  <!-- Chatbot Container -->
+  <div class="chat-container">
+    <div class="chat-header">🧱 Tile Calculator Chatbot</div>
+    <div class="chat-box" id="chat-box"></div>
+    <div class="chat-input">
+      <input type="text" id="user-input" placeholder="Type your message..." />
+      <button onclick="handleInput()">Send</button>
+    </div>
+  </div>
+
+  <!-- PDF Button -->
+  <div style="text-align: center; margin: 20px;">
+    <button onclick="downloadPDF()" class="pdf-button">
+      📄 Download Estimate as PDF
+    </button>
+  </div>
+
+  <!-- JS Script -->
+  <script src="script.js"></script>
+</body>
+</html>
